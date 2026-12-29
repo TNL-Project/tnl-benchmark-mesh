@@ -45,7 +45,7 @@ setupConfig( Config::ConfigDescription & config )
 
    config.addDelimiter( "Benchmark settings:" );
    config.addRequiredEntry< String >( "mesh-file", "Path of the mesh to load for the benchmark." );
-   config.addEntry< String >( "devices", "Run benchmarks on these devices.", "all" );
+   config.addEntry< String >( "device", "Device to run benchmarks on.", "all" );
    config.addEntryEnum( "all" );
    config.addEntryEnum( "host" );
    #ifdef HAVE_CUDA
